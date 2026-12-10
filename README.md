@@ -8,6 +8,16 @@ Proving full 24-round Ethereum `Keccak-f[1600]` and multi-block `keccak256` with
 
 ---
 
+## Contents
+
+- [Season 1: Wave 2 Open Research Goals & Quantitative Ladders](#season-1--wave-2-open-research-goals--quantitative-ladders-open-now)
+- [Scope and Honest Framing](#scope-and-honest-framing)
+- [Pinned Environment & Upstream Sources](#pinned-environment--upstream-sources)
+- [Base Specification & Goals Bundle](#base-specification--goals-bundle-keccak-arithmetization-goals)
+- [Tiered Open Research Goals](#tiered-open-research-goals-goal1_slicing--goal10_keccakupper)
+- [Reusing the Base Bundle to Close a Goal](#reusing-the-base-bundle-to-close-a-goal)
+- [Copy-Paste Submission claim Templates](#copy-paste-submission-claim-templates--2400-chars)
+
 ## Season 1 · Wave 2 Open Research Goals & Quantitative Ladders (OPEN NOW)
 
 Nine of the ten initial Wave 1 goals are now settled—including [`pr-24`](https://github.com/MuncleUscles/keccak-proving/pull/24), which **refuted `Goal8_Rmfe16Tight` (`¬ PolyRMFE 16 23`) across all `GF(2)`-linear encoders/decoders and proved `leanVM`'s deployed width `24` is optimal for 16 channels**! **Wave 2 is open** around `Goal10_KeccakUpper` (`< 38,400` ANDs) and four strictly on-objective circuit, RMFE, sponge, and soundness-backed prover-cost ladders.
